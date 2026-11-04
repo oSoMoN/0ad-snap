@@ -85,7 +85,7 @@ parts:
     after: [rustc]
     plugin: nil
     source: https://jenkins.wildfiregames.com/job/0ad-bundles/lastSuccessfulBuild/artifact/0ad-0.29.0dev-unix-build.tar.xz
-    source-checksum: sha1/7aa6b9dd410ea8e4bc054ed35ab6ba98b9415de6
+    source-checksum: sha1/310f4b3b9d58b45924f342572862cda8df534949
     build-packages:
       - binutils
       - cmake
@@ -144,7 +144,7 @@ parts:
   0ad-unix-data:
     plugin: dump
     source: https://jenkins.wildfiregames.com/job/0ad-bundles/lastSuccessfulBuild/artifact/0ad-0.29.0dev-unix-data.tar.xz
-    source-checksum: sha1/c651dc16ff155627ed8a7ed5a835b0c33e82141b
+    source-checksum: sha1/b5168d8be0916cf9f126b40baf91e39b3c357861
     organize:
       config: binaries/data/config
       mods: binaries/data/mods
