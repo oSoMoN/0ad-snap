@@ -75,11 +75,11 @@ layout:
 parts:
   rustc:
     plugin: rust
-    rust-channel: 1.76.0
+    rust-channel: 1.82.0
     source: .
     override-build: |
       rustup component remove clippy rust-docs
-      cargo install --locked cbindgen
+      cargo install --locked cbindgen@0.29.4
     override-prime: 'true'
   0ad-unix-build:
     after: [rustc]

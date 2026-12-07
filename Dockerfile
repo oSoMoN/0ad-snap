@@ -11,6 +11,5 @@ RUN apt -y install \
     patch pkg-config python3 sed uuid-dev wget xz-utils zlib1g-dev
 
 RUN curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \
-    | sh -s -- -y --default-toolchain 1.76.0 --profile minimal
-RUN /root/.cargo/bin/cargo install --locked cbindgen
-
+    | sh -s -- -y --default-toolchain 1.82.0 --profile minimal
+RUN /root/.cargo/bin/cargo install --locked cbindgen@0.29.4
