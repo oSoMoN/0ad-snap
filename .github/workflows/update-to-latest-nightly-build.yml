@@ -2,8 +2,10 @@ name: Update to the latest nightly build
 
 on:
   schedule:
-    # Run daily at 08:00 UTC
-    - cron: '0 8 * * *'
+    # Run at 08:00 UTC on the 1st and 15th of the month, which is when the
+    # release bundles (https://jenkins.wildfiregames.com/job/0ad-bundles/)
+    # are created
+    - cron: '0 8 1,15 * *'
   # Allow running manually, for testing purposes
   workflow_dispatch:
 
